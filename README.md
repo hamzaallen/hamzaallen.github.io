@@ -17,6 +17,8 @@ Open `http://localhost:8770` in your browser. No npm installation, backend, paid
 - `projects/customquoteai.html` — private-source Applied AI engineering case study.
 - `projects/nmr-modeling.html` — industrial regression and chemometrics case study.
 - `projects/scientific-computing.html` — scientific research and computing case study.
+- `projects/high-performance-stingray.html` — open-source HPC case study (parallel and GPU methods).
+- `projects/research-engineering-copilot.html` — AI agents and reproducibility tooling case study.
 - `research.html` — selected peer-reviewed publication links.
 - `assets/Hamza_El_Byad_Portfolio.pdf` — matching downloadable portfolio document.
 
