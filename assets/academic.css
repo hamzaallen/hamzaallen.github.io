@@ -591,6 +591,9 @@ a:focus-visible {
   gap: 24px;
 }
 
+/* An odd card out spans the full row instead of leaving a gap */
+.featured-project:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
 .featured-project {
   background: var(--mist);
   padding: 28px;
